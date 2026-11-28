@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-home":true,"permalink":"/60-gaming-notes/rol/avernus/1-descent-into-avernus/","tags":["rol/descent-into-avernus","gaming","gardenEntry"],"dgHomeLink":"true","dg-note-properties":{"tags":["rol/descent-into-avernus","gaming"]}}
+{"dg-publish":true,"permalink":"/60-gaming-notes/rol/avernus/1-descent-into-avernus/","tags":["rol/descent-into-avernus","gaming","gardenEntry"],"dgHomeLink":"true","dg-note-properties":{"tags":["rol/descent-into-avernus","gaming","gardenEntry"]}}
 ---
 
 

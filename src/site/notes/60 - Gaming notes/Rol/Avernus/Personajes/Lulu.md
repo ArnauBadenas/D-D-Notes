@@ -8,7 +8,7 @@
 > Elefantita dorada (hollyphant) que va recuperando su memoria. Sabe el paradero de la **Espada de Zariel** sin saberlo.
 
 ## Relaciones
-- [[60 - Gaming notes/Rol/Avernus/Personajes/Fel\|Fel]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Ace\|Ace]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Kat\|Kat]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Sergio\|Sergio]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Javi\|Javi]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Albugear\|Albugear]] — el grupo.
+- [[60 - Gaming notes/Rol/Avernus/Personajes/Fel\|Fel]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Ace\|Ace]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Kat\|Kat]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Sergio\|Sergio]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Javi\|Javi]] · [[Albugear\|Albugear]] — el grupo.
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Zariel\|Zariel]] y [[60 - Gaming notes/Rol/Avernus/Personajes/Lady Yael\|Lady Yael]] — pasado común.
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Chunka\|Chunka]] y [[60 - Gaming notes/Rol/Avernus/Personajes/Clonk\|Clonk]] — kenku que conoció.
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Niveral-Sca\|Niveral-Sca]] — la Doncella de la Eternidad.

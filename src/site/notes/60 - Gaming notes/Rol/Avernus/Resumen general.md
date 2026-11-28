@@ -91,6 +91,5 @@ Campaña de D&D (Baldur's Gate → Avernus). La narradora es **Lulu**, una criat
 ## Notas de reglas / sueltas
 - **Curar herida infernal:** cauterizar con medicina.
 - **Diablo vs demonio:** diablo = del infierno; demonio = del Abismo.
-- **Totems (Shaman):** Espíritus de Rayo, Escarcha, Ira, Vientos, Olas y Crepúsculo (notas de mecánicas).
 - Lulu puede crear agua bendita con *ceremony* + plata (sin clérigo).
 - Conversión usada: 1 oro ≈ 850 MXN ≈ 35,55 €.

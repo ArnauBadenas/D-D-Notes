@@ -8,7 +8,7 @@
 > Lleva el **escudo parlante** y conduce el Diabólido. Metió la primera moneda de alma y **liberó a Gargauth** en la Forja de Bel.
 
 ## Relaciones
-- [[60 - Gaming notes/Rol/Avernus/Personajes/Lulu\|Lulu]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Fel\|Fel]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Kat\|Kat]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Sergio\|Sergio]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Javi\|Javi]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Albugear\|Albugear]]
+- [[60 - Gaming notes/Rol/Avernus/Personajes/Lulu\|Lulu]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Fel\|Fel]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Kat\|Kat]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Sergio\|Sergio]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Javi\|Javi]] · [[Albugear\|Albugear]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Gargauth\|Gargauth]] — lo libera.
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Bel\|Bel]] · [[60 - Gaming notes/Rol/Avernus/Objetos/Diabólido\|Diabólido]] · [[60 - Gaming notes/Rol/Avernus/Objetos/Monedas de alma\|Monedas de alma]]
 

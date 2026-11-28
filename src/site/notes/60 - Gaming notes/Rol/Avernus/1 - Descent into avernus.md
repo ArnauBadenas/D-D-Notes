@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-home":true,"permalink":"/60-gaming-notes/rol/avernus/1-descent-into-avernus/","tags":["rol/descent-into-avernus","gaming","gardenEntry"],"dgHomeLink":"true","dg-note-properties":{"tags":["rol/descent-into-avernus","gaming","gardenEntry"]}}
+{"dg-publish":true,"permalink":"/60-gaming-notes/rol/avernus/1-descent-into-avernus/","tags":["rol/descent-into-avernus","gaming","gardenEntry"],"dgHomeLink":"true","dg-note-properties":{"tags":["rol/descent-into-avernus","gaming","gardenEntry"]}}
 ---
 
 
@@ -107,7 +107,6 @@
 
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Ace\|Ace]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Alan\|Alan]]
-- [[60 - Gaming notes/Rol/Avernus/Personajes/Albugear\|Albugear]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Amrik de la Casa Vanthampur\|Amrik de la Casa Vanthampur]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Asmodeus\|Asmodeus]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Balacros\|Balacros]]

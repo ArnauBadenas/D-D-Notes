@@ -8,7 +8,7 @@
 > Monedas que alimentan el **Diabólido** y otros motores. Cada moneda contiene un alma que grita al quemarse.
 
 ## Relaciones
-- [[60 - Gaming notes/Rol/Avernus/Objetos/Diabólido\|Diabólido]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Ace\|Ace]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Albugear\|Albugear]]
+- [[60 - Gaming notes/Rol/Avernus/Objetos/Diabólido\|Diabólido]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Ace\|Ace]] · [[Albugear\|Albugear]]
 - [[60 - Gaming notes/Rol/Avernus/Lugares/Avernus\|Avernus]]
 
 ## Apariciones

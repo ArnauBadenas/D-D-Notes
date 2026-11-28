@@ -8,7 +8,7 @@
 > Conduce el Diabólido y toca el órgano de Alto Bastión (*Megalovania*, +1d8 a cualquier d20 durante 1 h). También liga con todo lo que se mueve.
 
 ## Relaciones
-- [[60 - Gaming notes/Rol/Avernus/Personajes/Lulu\|Lulu]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Fel\|Fel]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Ace\|Ace]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Sergio\|Sergio]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Javi\|Javi]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Albugear\|Albugear]]
+- [[60 - Gaming notes/Rol/Avernus/Personajes/Lulu\|Lulu]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Fel\|Fel]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Ace\|Ace]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Sergio\|Sergio]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Javi\|Javi]] · [[Albugear\|Albugear]]
 - [[60 - Gaming notes/Rol/Avernus/Lugares/Alto Bastión\|Alto Bastión]] · [[60 - Gaming notes/Rol/Avernus/Objetos/Diabólido\|Diabólido]]
 
 ## Apariciones

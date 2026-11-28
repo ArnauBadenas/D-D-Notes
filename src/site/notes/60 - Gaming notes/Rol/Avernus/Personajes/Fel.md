@@ -8,7 +8,7 @@
 > También llamado **Feljavier**. Arquero; puede volar y llevar a otros. Su sueño con el yelmo reveló la espada y a los Kenku.
 
 ## Relaciones
-- [[60 - Gaming notes/Rol/Avernus/Personajes/Lulu\|Lulu]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Ace\|Ace]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Kat\|Kat]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Sergio\|Sergio]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Javi\|Javi]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Albugear\|Albugear]]
+- [[60 - Gaming notes/Rol/Avernus/Personajes/Lulu\|Lulu]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Ace\|Ace]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Kat\|Kat]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Sergio\|Sergio]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Javi\|Javi]] · [[Albugear\|Albugear]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Lady Yael\|Lady Yael]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Zariel\|Zariel]] — aparecen en su sueño.
 - [[60 - Gaming notes/Rol/Avernus/Objetos/Espada de Zariel\|Espada de Zariel]] — pista del yelmo.
 

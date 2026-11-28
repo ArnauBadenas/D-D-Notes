@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/60-gaming-notes/rol/avernus/1-descent-into-avernus/","tags":["rol/descent-into-avernus","gaming"],"dgHomeLink":"true","dg-note-properties":{"tags":["rol/descent-into-avernus","gaming"]}}
+{"dg-publish":true,"dg-home":true,"permalink":"/60-gaming-notes/rol/avernus/1-descent-into-avernus/","tags":["rol/descent-into-avernus","gaming","gardenEntry"],"dgHomeLink":"true","dg-note-properties":{"tags":["rol/descent-into-avernus","gaming"]}}
 ---
 
 
@@ -15,22 +15,22 @@
 <div style="display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; text-align:center;">
 <div style="aspect-ratio:1/1; min-height:150px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:14px; border-radius:14px; background:var(--background-secondary); border:1px solid var(--background-modifier-border);">
 <div style="font-size:3em; line-height:1; margin-bottom:4px;">📜</div>
-<div><a data-href="60 - Gaming notes/Rol/Avernus/Resumen general.md" href="60 - Gaming notes/Rol/Avernus/Resumen general.md" class="internal-link" target="_blank" rel="noopener"><b>Resumen general</b></a></div>
+<div><a data-href="60 - Gaming notes/Rol/Avernus/Resumen general.md" href="/D-D-Notes/60-gaming-notes/rol/avernus/resumen-general/" class="internal-link" target="_blank" rel="noopener"><b>Resumen general</b></a></div>
 <div><small>Arcos, trama y estado actual</small></div>
 </div>
 <div style="aspect-ratio:1/1; min-height:150px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:14px; border-radius:14px; background:var(--background-secondary); border:1px solid var(--background-modifier-border);">
 <div style="font-size:3em; line-height:1; margin-bottom:4px;">🎯</div>
-<div><a data-href="60 - Gaming notes/Rol/Avernus/Quest Book.md" href="60 - Gaming notes/Rol/Avernus/Quest Book.md" class="internal-link" target="_blank" rel="noopener"><b>Quest Book</b></a></div>
+<div><a data-href="60 - Gaming notes/Rol/Avernus/Quest Book.md" href="/D-D-Notes/60-gaming-notes/rol/avernus/quest-book/" class="internal-link" target="_blank" rel="noopener"><b>Quest Book</b></a></div>
 <div><small>Misiones y componentes</small></div>
 </div>
 <div style="aspect-ratio:1/1; min-height:150px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:14px; border-radius:14px; background:var(--background-secondary); border:1px solid var(--background-modifier-border);">
 <div style="font-size:3em; line-height:1; margin-bottom:4px;">🐘</div>
-<div><a data-href="60 - Gaming notes/Rol/Avernus/Conocimiento de Lulu.md" href="60 - Gaming notes/Rol/Avernus/Conocimiento de Lulu.md" class="internal-link" target="_blank" rel="noopener"><b>Conocimiento de Lulu</b></a></div>
+<div><a data-href="60 - Gaming notes/Rol/Avernus/Conocimiento de Lulu.md" href="/D-D-Notes/60-gaming-notes/rol/avernus/conocimiento-de-lulu/" class="internal-link" target="_blank" rel="noopener"><b>Conocimiento de Lulu</b></a></div>
 <div><small>Secretos y revelaciones</small></div>
 </div>
 <div style="aspect-ratio:1/1; min-height:150px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:14px; border-radius:14px; background:var(--background-secondary); border:1px solid var(--background-modifier-border);">
 <div style="font-size:3em; line-height:1; margin-bottom:4px;">🧠</div>
-<div><a data-href="60 - Gaming notes/Rol/Avernus/Memorias de lulu.md" href="60 - Gaming notes/Rol/Avernus/Memorias de lulu.md" class="internal-link" target="_blank" rel="noopener"><b>Memorias de lulu</b></a></div>
+<div><a data-href="60 - Gaming notes/Rol/Avernus/Memorias de lulu.md" href="/D-D-Notes/60-gaming-notes/rol/avernus/memorias-de-lulu/" class="internal-link" target="_blank" rel="noopener"><b>Memorias de lulu</b></a></div>
 <div><small>Dossier personal de Lulu</small></div>
 </div>
 </div>
@@ -42,27 +42,27 @@
 <div style="display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:14px; text-align:center;">
 <div style="aspect-ratio:1/1; min-height:130px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:12px; border-radius:14px; background:var(--background-secondary); border:1px solid var(--background-modifier-border);">
 <div style="font-size:2.8em; line-height:1; margin-bottom:4px;">👥</div>
-<div><a data-href="60 - Gaming notes/Rol/Avernus/Personajes.md" href="60 - Gaming notes/Rol/Avernus/Personajes.md" class="internal-link" target="_blank" rel="noopener"><b>Personajes</b></a></div>
+<div><a data-href="60 - Gaming notes/Rol/Avernus/Personajes.md" href="/D-D-Notes/60-gaming-notes/rol/avernus/personajes/" class="internal-link" target="_blank" rel="noopener"><b>Personajes</b></a></div>
 <div><small>PNJs y grupo</small></div>
 </div>
 <div style="aspect-ratio:1/1; min-height:130px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:12px; border-radius:14px; background:var(--background-secondary); border:1px solid var(--background-modifier-border);">
 <div style="font-size:2.8em; line-height:1; margin-bottom:4px;">🏰</div>
-<div><a data-href="60 - Gaming notes/Rol/Avernus/Lugares.md" href="60 - Gaming notes/Rol/Avernus/Lugares.md" class="internal-link" target="_blank" rel="noopener"><b>Lugares</b></a></div>
+<div><a data-href="60 - Gaming notes/Rol/Avernus/Lugares.md" href="/D-D-Notes/60-gaming-notes/rol/avernus/lugares/" class="internal-link" target="_blank" rel="noopener"><b>Lugares</b></a></div>
 <div><small>Baldur's, Elturel, Avernus</small></div>
 </div>
 <div style="aspect-ratio:1/1; min-height:130px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:12px; border-radius:14px; background:var(--background-secondary); border:1px solid var(--background-modifier-border);">
 <div style="font-size:2.8em; line-height:1; margin-bottom:4px;">⚔️</div>
-<div><a data-href="60 - Gaming notes/Rol/Avernus/Facciones.md" href="60 - Gaming notes/Rol/Avernus/Facciones.md" class="internal-link" target="_blank" rel="noopener"><b>Facciones</b></a></div>
+<div><a data-href="60 - Gaming notes/Rol/Avernus/Facciones.md" href="/D-D-Notes/60-gaming-notes/rol/avernus/facciones/" class="internal-link" target="_blank" rel="noopener"><b>Facciones</b></a></div>
 <div><small>Cultos y bandas</small></div>
 </div>
 <div style="aspect-ratio:1/1; min-height:130px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:12px; border-radius:14px; background:var(--background-secondary); border:1px solid var(--background-modifier-border);">
 <div style="font-size:2.8em; line-height:1; margin-bottom:4px;">🔮</div>
-<div><a data-href="60 - Gaming notes/Rol/Avernus/Objetos.md" href="60 - Gaming notes/Rol/Avernus/Objetos.md" class="internal-link" target="_blank" rel="noopener"><b>Objetos</b></a></div>
+<div><a data-href="60 - Gaming notes/Rol/Avernus/Objetos.md" href="/D-D-Notes/60-gaming-notes/rol/avernus/objetos/" class="internal-link" target="_blank" rel="noopener"><b>Objetos</b></a></div>
 <div><small>Artefactos y equipo</small></div>
 </div>
 <div style="aspect-ratio:1/1; min-height:130px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:12px; border-radius:14px; background:var(--background-secondary); border:1px solid var(--background-modifier-border);">
 <div style="font-size:2.8em; line-height:1; margin-bottom:4px;">✉️</div>
-<div><a data-href="60 - Gaming notes/Rol/Avernus/Cartas.md" href="60 - Gaming notes/Rol/Avernus/Cartas.md" class="internal-link" target="_blank" rel="noopener"><b>Cartas</b></a></div>
+<div><a data-href="60 - Gaming notes/Rol/Avernus/Cartas.md" href="/D-D-Notes/60-gaming-notes/rol/avernus/cartas/" class="internal-link" target="_blank" rel="noopener"><b>Cartas</b></a></div>
 <div><small>Misivas y notas</small></div>
 </div>
 </div>

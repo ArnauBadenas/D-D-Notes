@@ -475,6 +475,19 @@ module.exports = function(eleventyConfig) {
     return date && date.toISOString();
   });
 
+  eleventyConfig.addFilter("prefixGraphUrls", function(graph) {
+    if (!graph) return graph;
+    const nodes = {};
+    for (const [key, node] of Object.entries(graph.nodes || {})) {
+      nodes[key] = { ...node, url: withPathPrefix(node.url) };
+    }
+    return {
+      ...graph,
+      nodes,
+      homeAlias: withPathPrefix(graph.homeAlias),
+    };
+  });
+
   eleventyConfig.addFilter("link", function(str) {
     return (
       str &&

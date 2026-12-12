@@ -22,12 +22,12 @@ De mas cerca parece ser una tienda. Se acerca un diablo desde dentro, parece ser
 Nos pregunta que banda somos, yo le digo Soy lulu!
 y dice ahh... sois los soylulu... interesante nombre.
 
+Nos da la info de que los [[60 - Gaming notes/Rol/Avernus/Facciones/Hellriders\|Hellriders]] han derrocado a [[60 - Gaming notes/Rol/Avernus/Personajes/Kolasiah\|Kolasiah]]. Llama #### a [[60 - Gaming notes/Rol/Avernus/Personajes/Kat\|Kat]] en gigante wtf...
+Le recuperamos de la depresion, nos dice que quizas ha visto al bicho de la adamantina [[60 - Gaming notes/Rol/Avernus/Personajes/Sibriex\|Sibriex]],
+le digo si esta dispuesto a jugarse la vida, dice que no y le disparo, se muere.
+Tocará lootear.
 
-
-
-
-
-
-
+Al momento de quitarle el alma, vemos que su cuerpo empieza a crecer hasta ser gigante... este era.. [[60 - Gaming notes/Rol/Avernus/Personajes/Uldrak\|Uldrak]]???
+Oops...
 ## Enlaces
 [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 26\|Sesión 26]] ← anterior · [[60 - Gaming notes/Rol/Avernus/Personajes\|Personajes]] · [[60 - Gaming notes/Rol/Avernus/Resumen general\|Resumen general]] · [[60 - Gaming notes/Rol/Avernus/Quest Book\|Quest Book]]

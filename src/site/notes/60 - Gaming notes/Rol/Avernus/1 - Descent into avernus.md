@@ -98,7 +98,7 @@
 | [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 24\|Sesión 24]]   | 9:39 PM - November 28, 2026 |
 | [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 25\|Sesión 25]]   | 9:39 PM - November 28, 2026 |
 | [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 26\|Sesión 26]]   | 6:23 PM - December 12, 2026 |
-| [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 27\|Sesión 27]]   | 8:27 PM - December 12, 2026 |
+| [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 27\|Sesión 27]]   | 9:13 PM - December 12, 2026 |
 
 { .block-language-dataview}
 

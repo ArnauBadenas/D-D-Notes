@@ -1,4 +1,3 @@
-require("dotenv").config();
 const markdownIt = require("markdown-it");
 const fs = require("fs");
 const matter = require("gray-matter");
@@ -8,11 +7,6 @@ const faviconsPlugin = require("eleventy-plugin-gen-favicons");
 const normalizeFavicon = require("./src/site/normalize-favicon.js");
 const { convertMdHrefs } = require("./src/helpers/linkUtils");
 const nodePath = require("path");
-
-function withPathPrefix(url) {
-  const prefix = (process.env.ELEVENTY_PATH_PREFIX || "").replace(/\/$/, "");
-  return prefix && url && url.startsWith("/") ? `${prefix}${url}` : url;
-}
 
 const FAVICON_SOURCE = "./src/site/favicon.svg";
 const FAVICON_NORMALIZED = "./.cache/favicon.normalized.svg";
@@ -475,19 +469,6 @@ module.exports = function(eleventyConfig) {
     return date && date.toISOString();
   });
 
-  eleventyConfig.addFilter("prefixGraphUrls", function(graph) {
-    if (!graph) return graph;
-    const nodes = {};
-    for (const [key, node] of Object.entries(graph.nodes || {})) {
-      nodes[key] = { ...node, url: withPathPrefix(node.url) };
-    }
-    return {
-      ...graph,
-      nodes,
-      homeAlias: withPathPrefix(graph.homeAlias),
-    };
-  });
-
   eleventyConfig.addFilter("link", function(str) {
     return (
       str &&
@@ -581,10 +562,7 @@ module.exports = function(eleventyConfig) {
       const title = dataViewJsLink.innerHTML;
       const { attributes, innerHTML } = getAnchorAttributes(notePath, title);
       for (const key in attributes) {
-        dataViewJsLink.setAttribute(
-          key,
-          key === "href" ? withPathPrefix(attributes[key]) : attributes[key]
-        );
+        dataViewJsLink.setAttribute(key, attributes[key]);
       }
       dataViewJsLink.innerHTML = innerHTML;
     }
@@ -929,7 +907,6 @@ module.exports = function(eleventyConfig) {
   userEleventySetup(eleventyConfig);
 
   return {
-    pathPrefix: process.env.ELEVENTY_PATH_PREFIX || "/",
     dir: {
       input: "src/site",
       output: "dist",

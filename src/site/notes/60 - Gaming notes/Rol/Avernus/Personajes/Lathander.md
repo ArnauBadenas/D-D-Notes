@@ -5,7 +5,7 @@
 # Lathander
 
 > [!info] Dios de la juventud y la vitalidad
-> Conocido en las notas como **Lazanderm**. Uno de los cuatro patrones que velan por Elturel.
+> Uno de los cuatro patrones que velan por Elturel.
 
 ## Relaciones
 - [[60 - Gaming notes/Rol/Avernus/Lugares/Elturel\|Elturel]] · [[60 - Gaming notes/Rol/Avernus/Lugares/Cementerio de Elturel\|Cementerio de Elturel]]

@@ -98,7 +98,7 @@
 | [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 24\|Sesión 24]]   | 9:39 PM - November 28, 2026 |
 | [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 25\|Sesión 25]]   | 9:39 PM - November 28, 2026 |
 | [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 26\|Sesión 26]]   | 6:23 PM - December 12, 2026 |
-| [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 27\|Sesión 27]]   | 8:01 PM - December 12, 2026 |
+| [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 27\|Sesión 27]]   | 8:11 PM - December 12, 2026 |
 
 { .block-language-dataview}
 
@@ -153,7 +153,7 @@
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Thurstwell Vanthampur\|Thurstwell Vanthampur]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Torm\|Torm]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Tyr\|Tyr]]
-- [[60 - Gaming notes/Rol/Avernus/Personajes/Undrak\|Undrak]]
+- [[60 - Gaming notes/Rol/Avernus/Personajes/Uldrak\|Uldrak]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Vaaz\|Vaaz]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Yeenoghu\|Yeenoghu]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Yignath\|Yignath]]

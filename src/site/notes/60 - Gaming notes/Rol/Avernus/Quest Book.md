@@ -61,7 +61,7 @@ La bruja del Fuerte Knucklebone puede devolverle la memoria a Lulu si reunimos l
 	- **Ojo:** los Golgari son peligrosos y hay 3 guaridas de bandas alrededor; conviene llevar algo que Kolasiah quiera.
 	- [x] **Plan Ravnika / Braska:** Red Ruth nos dio canal con Ravnika. Hablamos con **[[60 - Gaming notes/Rol/Avernus/Personajes/Braska\|Braska]]**, reina de los Golgari: abrirá un **portal en 4 h** para que los Golgari de Avernus (Kolasiah) vuelvan a Ravnika. Avisarles y llevarlos al portal a tiempo. Parentesco Braska–Kolasiah: **desconocido**.
 	- **Enlaces:** [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 17\|Sesión 17]], [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 18\|Sesión 18]]
-- [ ] Investigar el taller del inventor **[[60 - Gaming notes/Rol/Avernus/Personajes/Undrak\|Undrak]]** (metido en un yelmo titánico, oeste de las planicies de fuego). Su padre es **Gont**, en Elysium.
+- [ ] Investigar el taller del inventor **[[60 - Gaming notes/Rol/Avernus/Personajes/Uldrak\|Uldrak]]** (metido en un yelmo titánico, oeste de las planicies de fuego). Su padre es **Gont**, en Elysium.
 	- **Enlaces:** [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 18\|Sesión 18]]
 
 ---

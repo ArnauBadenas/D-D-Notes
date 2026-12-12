@@ -8,7 +8,7 @@
 > Plano celestial donde se encuentra **Gont**, el titán padre de Undrak.
 
 ## Relaciones
-- [[60 - Gaming notes/Rol/Avernus/Personajes/Gont\|Gont]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Undrak\|Undrak]]
+- [[60 - Gaming notes/Rol/Avernus/Personajes/Gont\|Gont]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Uldrak\|Uldrak]]
 
 ## Apariciones
 [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 18\|Sesión 18]]

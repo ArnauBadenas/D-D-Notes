@@ -15,6 +15,9 @@ Ace trata de investigar el [[60 - Gaming notes/Rol/Avernus/Objetos/Arco de asedi
 Vemos un monticulo sobre una torre, nos acercamos, vemos escamas, nos acercamos, vemos un casco del tamaño de una casa y una espada del tamaño de un rascacielos clavada al lado.
 ![Pasted image 20261212200051.png\|965](/img/user/99%20-%20images/Pasted%20image%2020261212200051.png)
 Lulu tiene miedo.
+Kat se acerca, ve unas inscripciones en gigante, y... sabe gigante? vaya, esta lulu no se la esperaba.
+Parecen ser parte de un juramento de un paladín, habla de como [[60 - Gaming notes/Rol/Avernus/Personajes/Uldrak\|Uldrak]], hijo de gont y servidor de surtur, parte hacia averno para derrotar de una vez por todas a la reina dragon [[60 - Gaming notes/Rol/Avernus/Personajes/Tiamat\|Tiamat]].
+
 
 
 

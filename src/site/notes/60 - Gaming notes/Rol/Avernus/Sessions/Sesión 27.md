@@ -18,6 +18,11 @@ Lulu tiene miedo.
 Kat se acerca, ve unas inscripciones en gigante, y... sabe gigante? vaya, esta lulu no se la esperaba.
 Parecen ser parte de un juramento de un paladín, habla de como [[60 - Gaming notes/Rol/Avernus/Personajes/Uldrak\|Uldrak]], hijo de gont y servidor de surtur, parte hacia averno para derrotar de una vez por todas a la reina dragon [[60 - Gaming notes/Rol/Avernus/Personajes/Tiamat\|Tiamat]].
 
+De mas cerca parece ser una tienda. Se acerca un diablo desde dentro, parece ser un [[Diablo espinoso\|Diablo espinoso]] vestido con una especie de delantal. Parece ser el vendedor de la [[60 - Gaming notes/Rol/Avernus/Lugares/Tumba de Uldrak\|Tumba de Uldrak]].
+Nos pregunta que banda somos, yo le digo Soy lulu!
+y dice ahh... sois los soylulu... interesante nombre.
+
+
 
 
 

@@ -8,6 +8,15 @@ const normalizeFavicon = require("./src/site/normalize-favicon.js");
 const { convertMdHrefs } = require("./src/helpers/linkUtils");
 const nodePath = require("path");
 
+require("dotenv").config();
+
+// Path the site is served under (e.g. "/D-D-Notes" on GitHub Pages project
+// sites), without a trailing slash. Empty when served from the domain root.
+const PATH_PREFIX_NO_TRAIL = (process.env.ELEVENTY_PATH_PREFIX || "").replace(
+  /\/+$/,
+  ""
+);
+
 const FAVICON_SOURCE = "./src/site/favicon.svg";
 const FAVICON_NORMALIZED = "./.cache/favicon.normalized.svg";
 normalizeFavicon(FAVICON_SOURCE, FAVICON_NORMALIZED);
@@ -15,6 +24,7 @@ const tocPlugin = require("eleventy-plugin-nesting-toc");
 const { parse } = require("node-html-parser");
 const htmlMinifier = require("html-minifier-terser");
 const pluginRss = require("@11ty/eleventy-plugin-rss");
+const { EleventyHtmlBasePlugin } = require("@11ty/eleventy");
 
 // Minifying inline JS/CSS is the single most expensive part of the build, and
 // nearly every page carries the same inline scripts and styles from the
@@ -237,6 +247,41 @@ const markdownFileTypeRegex = /\.(md|markdown)$/i;
 const isMarkdownPage = (inputPath) => inputPath && inputPath.match(markdownFileTypeRegex);
 
 module.exports = function(eleventyConfig) {
+  // When the site is hosted under a subpath (e.g. a GitHub Pages project site
+  // at /D-D-Notes/), root-absolute URLs must be prefixed or every asset and
+  // internal link 404s. ELEVENTY_PATH_PREFIX is set by the deploy workflow.
+  const pathPrefix = process.env.ELEVENTY_PATH_PREFIX || "/";
+  const pathPrefixNoTrail = pathPrefix.replace(/\/+$/, "");
+  eleventyConfig.pathPrefix = pathPrefix;
+  eleventyConfig.addPlugin(EleventyHtmlBasePlugin);
+
+  // The <base> plugin only rewrites HTML attributes. Inline fetch() calls and
+  // the generated JSON indexes (search, graph, webmanifest) keep root-absolute
+  // paths, so prefix those as well.
+  eleventyConfig.addTransform("pathPrefix", function(content, outputPath) {
+    if (!pathPrefixNoTrail) {
+      return content;
+    }
+    if (outputPath && outputPath.endsWith(".html")) {
+      return content
+        .replace(/(\bfetch\(\s*["'])\/(?!\/)/g, `$1${pathPrefixNoTrail}/`)
+        .replace(
+          /(window\.location(?:\.href)?\s*=\s*["'])\/(?!\/)/g,
+          `$1${pathPrefixNoTrail}/`
+        );
+    }
+    if (
+      outputPath &&
+      (outputPath.endsWith(".json") || outputPath.endsWith(".webmanifest"))
+    ) {
+      const alreadyPrefixed = `${pathPrefixNoTrail}/`;
+      return content.replace(/"(\/(?!\/)[^"\\]*)"/g, (match, p) =>
+        p.startsWith(alreadyPrefixed) ? match : `"${pathPrefixNoTrail}${p}"`
+      );
+    }
+    return content;
+  });
+
   eleventyConfig.setLiquidOptions({
     dynamicPartials: true,
   });
@@ -562,7 +607,20 @@ module.exports = function(eleventyConfig) {
       const title = dataViewJsLink.innerHTML;
       const { attributes, innerHTML } = getAnchorAttributes(notePath, title);
       for (const key in attributes) {
-        dataViewJsLink.setAttribute(key, attributes[key]);
+        let value = attributes[key];
+        // This transform runs after the HTML <base> plugin has already
+        // prefixed URLs, and it overwrites href with a raw permalink. Re-apply
+        // the prefix so these links do not fall back to the domain root.
+        if (
+          key === "href" &&
+          PATH_PREFIX_NO_TRAIL &&
+          typeof value === "string" &&
+          value.startsWith("/") &&
+          !value.startsWith(`${PATH_PREFIX_NO_TRAIL}/`)
+        ) {
+          value = PATH_PREFIX_NO_TRAIL + value;
+        }
+        dataViewJsLink.setAttribute(key, value);
       }
       dataViewJsLink.innerHTML = innerHTML;
     }
@@ -858,6 +916,27 @@ module.exports = function(eleventyConfig) {
       console.log(`[image] Image optimization complete`);
       pendingImageJobs.length = 0;
     }
+
+    // The favicon plugin writes manifest.webmanifest directly to disk (outside
+    // of Eleventy's transforms), so its icon paths need prefixing here.
+    if (pathPrefixNoTrail) {
+      const manifestPath = nodePath.join("dist", "manifest.webmanifest");
+      try {
+        if (fs.existsSync(manifestPath)) {
+          const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
+          if (Array.isArray(manifest.icons)) {
+            manifest.icons = manifest.icons.map((icon) =>
+              icon && typeof icon.src === "string" && icon.src.startsWith("/")
+                ? { ...icon, src: pathPrefixNoTrail + icon.src }
+                : icon
+            );
+          }
+          fs.writeFileSync(manifestPath, JSON.stringify(manifest));
+        }
+      } catch (err) {
+        console.warn(`[manifest] Could not prefix icon paths: ${err.message}`);
+      }
+    }
   });
   eleventyConfig.addWatchTarget(FAVICON_SOURCE);
   eleventyConfig.addPlugin(faviconsPlugin, { outputDir: "dist" });
@@ -912,6 +991,7 @@ module.exports = function(eleventyConfig) {
       output: "dist",
       data: `_data`,
     },
+    pathPrefix,
     templateFormats: ["njk", "md", "11ty.js", "canvas"],
     htmlTemplateEngine: "njk",
     markdownTemplateEngine: false,

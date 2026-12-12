@@ -65,8 +65,8 @@ Campaña de D&D (Baldur's Gate → Avernus). La narradora es **Lulu**, una criat
 > Detalle, estado y enlaces en [[60 - Gaming notes/Rol/Avernus/Quest Book\|Quest Book]].
 - [ ] Encontrar la **Espada de Zariel** (vía Kenku: **Chunka** y **Clonk**).
 - [ ] Reparar la máquina onírica de la hag para recuperar la memoria de Lulu.
-	- [ ] **Pistón astral** → Malargan / taller de Undrak.
-	- [ ] **Hearthstone** → la tiene **Red Ruth** (Suniel solo está fuera de su casa). La casa tiene una barrera mágica: el *Misty Step* no funciona para salir.
+	- [x] **Pistón astral** → Malargan / taller de Undrak.
+	- [x] **Hearthstone** → la tiene **Red Ruth** (Suniel solo está fuera de su casa). La casa tiene una barrera mágica: el *Misty Step* no funciona para salir.
 		- Opciones: engañarla, negociar un trato o investigar las defensas desde fuera.
 	- [ ] **Caja de cambios nirvaniana** → nave de modrons estrellada en el Estigio.
 	- [ ] **Arena de Flegedos** → recompensa de Bel.
@@ -75,8 +75,8 @@ Campaña de D&D (Baldur's Gate → Avernus). La narradora es **Lulu**, una criat
 - [ ] Averiguar qué pasó con el cadáver de **Olanthius** y la magia diabólica que Zariel canalizó en él.
 - [ ] Localizar el **Emporio ambulante de Mahadi** (daga poderosa, manos inquietantes).
 - [ ] Visitar el **volcán del norte** y el taller de **Undrak**.
-- [ ] Contactar a **Malargan / Kolasiah** (Golgari, tierras de ceniza).
-	- [ ] **Plan Ravnika / Braska:** Red Ruth nos dio canal con Ravnika. Hablamos con **Braska**, reina de los Golgari: abrirá un **portal en 4 h** para que los Golgari de Avernus (Kolasiah) vuelvan a Ravnika. Avisarles y llevarlos al portal a tiempo. Parentesco Braska–Kolasiah: **desconocido**.
+- [x] Contactar a **Malargan / Kolasiah** (Golgari, tierras de ceniza).
+	- [x] **Plan Ravnika / Braska:** Red Ruth nos dio canal con Ravnika. Hablamos con **Braska**, reina de los Golgari: abrirá un **portal en 4 h** para que los Golgari de Avernus (Kolasiah) vuelvan a Ravnika. Avisarles y llevarlos al portal a tiempo. Parentesco Braska–Kolasiah: **desconocido**.
 
 ---
 

@@ -8,7 +8,7 @@
 > Nos recibe en **Candlekeep** y abre el portal al infierno que lleva a Hellturel.
 
 ## Relaciones
-- [[60 - Gaming notes/Rol/Avernus/Lugares/Candlekeep\|Candlekeep]] · [[60 - Gaming notes/Rol/Avernus/Lugares/Elturel\|Elturel]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Sergio\|Sergio]]
+- [[60 - Gaming notes/Rol/Avernus/Lugares/Candlekeep\|Candlekeep]] · [[60 - Gaming notes/Rol/Avernus/Lugares/Elturel\|Elturel]] · [[Sergio\|Sergio]]
 - [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 10\|Sesión 10]]
 
 ## Enlaces

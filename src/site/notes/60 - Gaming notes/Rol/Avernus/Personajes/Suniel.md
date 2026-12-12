@@ -3,9 +3,7 @@
 ---
 
 # Suniel
-
-> [!info] Guardiana
-> Está fuera de la casa de **Red Ruth**. (Nota: originalmente se indicó que guardaba la hearthstone, pero pertenece a Red Ruth).
+Parte de los golgari, 
 
 ## Relaciones
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Red Ruth\|Red Ruth]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Mad Maggie\|Mad Maggie]]

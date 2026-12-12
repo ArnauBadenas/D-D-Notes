@@ -97,7 +97,7 @@
 | [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 23\|Sesión 23]]   | 9:39 PM - November 28, 2026 |
 | [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 24\|Sesión 24]]   | 9:39 PM - November 28, 2026 |
 | [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 25\|Sesión 25]]   | 9:39 PM - November 28, 2026 |
-| [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 26\|Sesión 26]]   | 9:39 PM - November 28, 2026 |
+| [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 26\|Sesión 26]]   | 6:23 PM - December 12, 2026 |
 
 { .block-language-dataview}
 
@@ -123,7 +123,6 @@
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Haruman\|Haruman]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Helm\|Helm]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Hiro\|Hiro]]
-- [[60 - Gaming notes/Rol/Avernus/Personajes/Javi\|Javi]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Kat\|Kat]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Klav Ikaia\|Klav Ikaia]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Klim Jasso\|Klim Jasso]]
@@ -143,7 +142,6 @@
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Oshalla\|Oshalla]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Red Ruth\|Red Ruth]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Remigio\|Remigio]]
-- [[60 - Gaming notes/Rol/Avernus/Personajes/Sergio\|Sergio]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Suniel\|Suniel]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Sylvanus\|Sylvanus]]
 - [[60 - Gaming notes/Rol/Avernus/Personajes/Sylvira Savikas\|Sylvira Savikas]]

@@ -29,14 +29,14 @@ La bruja del Fuerte Knucklebone puede devolverle la memoria a Lulu si reunimos l
 | Componente                 | Estado      | Pista / dónde                                                                 | Enlaces                      |
 | -------------------------- | ----------- | ----------------------------------------------------------------------------- | ---------------------------- |
 | Pistón astral              | ✅DONE!!     | Nos lo dió kolasiah como recompensa por devolverlos a ravnika                 | [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 17\|Sesión 17]], [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 18\|Sesión 18]] |
-| Hearthstone                | Pendiente   | La tiene **Red Ruth**; barrera mágica en su casa (no funciona *Misty Step*)    | [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 17\|Sesión 17]]                |
+| Hearthstone                | DONE        | La tiene **Red Ruth**; barrera mágica en su casa (no funciona *Misty Step*)   | [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 17\|Sesión 17]]                |
 | Caja de cambios nirvaniana | Pendiente   | Nave de **modrons** estrellada en el Río Estigio, al otro lado de Knucklebone | [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 17\|Sesión 17]]                |
 | Arena de Flegedos          | 🔄 En curso | Recompensa de **Bel** a cambio de las barras de adamantina                    | [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 19\|Sesión 19]]                |
 
 - **Relacionado:** [[60 - Gaming notes/Rol/Avernus/Memorias de lulu\|Memorias de lulu]], [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 18\|Sesión 18]]
 
 ### Hearthstone 
-- [ ] Conseguir la **hearthstone** de **[[60 - Gaming notes/Rol/Avernus/Personajes/Red Ruth\|Red Ruth]]**
+- [x] Conseguir la **hearthstone** de **[[60 - Gaming notes/Rol/Avernus/Personajes/Red Ruth\|Red Ruth]]**
 	- **Opciones:** negociar un trato · engañarla · pegarle (no: se escapa) · ofrecerle acabar con **[[60 - Gaming notes/Rol/Avernus/Personajes/Mad Maggie\|Mad Maggie]]** (no: es la que dice; quizá se puede falsear).
 	- La casa de Red Ruth tiene una **barrera mágica** que bloquea el teletransporte (*Misty Step* falló). Suniel está fuera de la casa.
 
@@ -46,14 +46,14 @@ La bruja del Fuerte Knucklebone puede devolverle la memoria a Lulu si reunimos l
 
 - [ ] Conseguir una **barra de adamantina** como recado de **[[60 - Gaming notes/Rol/Avernus/Personajes/Bel\|Bel]]**.
 - **Recompensa:** arena de Flegedos (para la máquina onírica).
-- **Estado:** en curso; el grupo ya va acompañado de los **Agallastados**.
+- **Estado:** en curso; el grupo ya va acompañado de los **Agallastados**. Estan con el [[60 - Gaming notes/Rol/Avernus/Personajes/Sibriex\|Sibriex]], un bicho encadenado por bel
 - **Enlaces:** [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 19\|Sesión 19]], [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 22\|Sesión 22]]
 
 ---
 
 ## 🗺️ Exploración pendiente
 
-- [ ] Localizar el **Emporio ambulante de Mahadi** (mercado itinerante; su daga es muy poderosa y sus manos dan grima).
+- [ ] Localizar el **Emporio ambulante de Mahadi** (mercado itinerante; su daga es muy poderosa y sus manos dan grima). Quizas alli encontramos el cuerno para [[60 - Gaming notes/Rol/Avernus/Objetos/Arco de asedio demoníaco\|Arco de asedio demoníaco]] o materiales para spells (focus de 1000G o ivory strips worth 50g (legend lore))
 	- **Enlaces:** [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 18\|Sesión 18]]
 - [ ] Visitar el **volcán del norte**.
 	- **Enlaces:** [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 18\|Sesión 18]], [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 19\|Sesión 19]]
@@ -61,7 +61,7 @@ La bruja del Fuerte Knucklebone puede devolverle la memoria a Lulu si reunimos l
 	- **Ojo:** los Golgari son peligrosos y hay 3 guaridas de bandas alrededor; conviene llevar algo que Kolasiah quiera.
 	- [x] **Plan Ravnika / Braska:** Red Ruth nos dio canal con Ravnika. Hablamos con **[[60 - Gaming notes/Rol/Avernus/Personajes/Braska\|Braska]]**, reina de los Golgari: abrirá un **portal en 4 h** para que los Golgari de Avernus (Kolasiah) vuelvan a Ravnika. Avisarles y llevarlos al portal a tiempo. Parentesco Braska–Kolasiah: **desconocido**.
 	- **Enlaces:** [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 17\|Sesión 17]], [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 18\|Sesión 18]]
-- [ ] Investigar el taller del inventor **Undrak** (metido en un yelmo titánico, oeste de las planicies de fuego). Su padre es **Gont**, en Elysium.
+- [ ] Investigar el taller del inventor **[[60 - Gaming notes/Rol/Avernus/Personajes/Undrak\|Undrak]]** (metido en un yelmo titánico, oeste de las planicies de fuego). Su padre es **Gont**, en Elysium.
 	- **Enlaces:** [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 18\|Sesión 18]]
 
 ---

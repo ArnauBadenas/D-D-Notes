@@ -8,7 +8,7 @@
 > Aquí **Sylvira Savikas** abre el portal al infierno.
 
 ## Relaciones
-- [[60 - Gaming notes/Rol/Avernus/Personajes/Sylvira Savikas\|Sylvira Savikas]] · [[60 - Gaming notes/Rol/Avernus/Personajes/Sergio\|Sergio]] · [[60 - Gaming notes/Rol/Avernus/Lugares/Elturel\|Elturel]]
+- [[60 - Gaming notes/Rol/Avernus/Personajes/Sylvira Savikas\|Sylvira Savikas]] · [[Sergio\|Sergio]] · [[60 - Gaming notes/Rol/Avernus/Lugares/Elturel\|Elturel]]
 
 ## Apariciones
 [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 10\|Sesión 10]]

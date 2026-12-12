@@ -30,6 +30,7 @@ Fel intenta convencer a la bruja que su punta de flecha es capaz de incapatizar 
 Se tira un poco hacia atras y dice... "yo no tengo ninguna hearthstone..."
 
 Despues de un tira y afloja muy intenso, conseguimos la hearthstone con el plan de Fel!!! perdemos una moneda para que nos deje salir y tal.
+
 ## Enlaces
 [[60 - Gaming notes/Rol/Avernus/Sessions/Sesión 25\|Sesión 25]] ← anterior · [[60 - Gaming notes/Rol/Avernus/Personajes\|Personajes]] · [[60 - Gaming notes/Rol/Avernus/Resumen general\|Resumen general]] · [[60 - Gaming notes/Rol/Avernus/Quest Book\|Quest Book]]
 
